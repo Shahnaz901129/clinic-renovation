@@ -1,2 +1,3 @@
-# clinic-renovation
-Clinic renovation landing page, Shahnaz Healthcare Interiors
+# Clinic renovation landing page
+
+Finished page for Shahnaz Healthcare Interiors, published with GitHub Pages.
